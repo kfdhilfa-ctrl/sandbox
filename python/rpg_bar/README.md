@@ -40,6 +40,7 @@ Was passing this exact test case:
 ```python
 create_character('ren', 4, 2, 1)
 # Expected output: 'ren\nSTR ●●●●○○○○○○\nINT ●●○○○○○○○○\nCHA ●○○○○○○○○○'
+```
 
 I initially used a multi-line (triple-quoted) f-string to format it, which never passed the test—even though the output looked identical to what the user story wanted! After seconds that felt like years wondering what I was doing staring at my computer screen, I finally looked closely at the test line itself and decided to use the `\n` escape character for new lines instead of a multi-line string. (And that’s when I realized that triple-quoted f-strings include unwanted whitespace before newlines depending on how they’re formatted!)
 
